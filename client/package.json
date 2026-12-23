@@ -139,7 +139,7 @@
     "webpack-dev-server": "^5.2.6",
     "fast-uri": "^3.1.9",
     "postcss": "^8.5.31",
-    "postcss-selector-parser": "^7.1.7",
+    "postcss-selector-parser": "^7.2.1",
     "source-map-js": "^1.2.2",
     "colord": "^2.10.0",
     "compression": "^1.8.2",
